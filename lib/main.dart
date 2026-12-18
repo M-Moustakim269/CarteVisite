@@ -10,7 +10,7 @@ class CarteVisite extends StatelessWidget {
     return MaterialApp(
       title: 'Carte de visite',
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.orange),
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
       ),
       home: const Scaffold(
         body: Center(
